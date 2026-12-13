@@ -1,0 +1,10 @@
+__pycache__
+content_data
+content_dataset
+style_data
+style_dataset
+experiment
+static
+.env
+.venv
+.DS_Store
